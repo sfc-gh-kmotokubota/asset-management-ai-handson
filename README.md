@@ -36,9 +36,10 @@ Snowflake Marketplace の公開証券データと非構造化データ（決算�
 
 ### 使う Snowflake 機能
 
-`AI_PARSE_DOCUMENT` / `AI_SENTIMENT` / `AI_CLASSIFY` / `AI_EXTRACT` / `AI_AGG` /
+`AI_PARSE_DOCUMENT` / `AI_SENTIMENT` / `AI_CLASSIFY` / `AI_EXTRACT` / `AI_AGG` / `AI_FILTER` /
 `SPLIT_TEXT_MARKDOWN_HEADER` / `AI_GENERATE_TABLE_DESC` / Semantic View / Cortex Analyst /
-Cortex Search / Cortex Agent（skills 付き）/ Snowflake CoWork
+Snowflake Dashboards / Cortex Search / Cortex Agent（カスタム Skill 作成付き）/
+Snowflake CoWork（Automations）/ Cortex Agent Evaluations / Observability
 
 ---
 
@@ -48,10 +49,10 @@ Cortex Search / Cortex Agent（skills 付き）/ Snowflake CoWork
 |---|---|---|---|
 | 事前準備 | （Snowsight 操作） | Marketplace からデータを取得 | ⏱️ 5分 |
 | Step 0 | `setup.sql` | 環境構築・データキュレーション | ⏱️ 10分 |
-| Part 1 | `part1_ai_functions.ipynb` | AI Functions で非構造化データを構造化する | ⏱️ 35分 |
-| Part 2 | `part2_cortex_analyst.ipynb` | Semantic View と Cortex Analyst | ⏱️ 30分 |
-| — | 休憩 | | ⏱️ 10分 |
-| Part 3 | `part3_cortex_agent.ipynb` | Cortex Search / Agent / Snowflake CoWork | ⏱️ 30分 |
+| Part 1 | `part1_ai_functions.ipynb` | AI Functions（`AI_FILTER` 含む）で非構造化データを構造化する | ⏱️ 30分 |
+| Part 2 | `part2_cortex_analyst.ipynb` | Semantic View・Cortex Analyst・Snowflake Dashboards | ⏱️ 30分 |
+| — | 休憩 | | ⏱️ 5分 |
+| Part 3 | `part3_cortex_agent.ipynb` | Cortex Search・カスタムSkill作成・Agent・CoWork Automations・Agent評価 | ⏱️ 40分 |
 
 ---
 
@@ -251,6 +252,7 @@ Notebook を開いたら、右上のウェアハウス選択で **`SNOW_AM_WH`**
 | `GOLD_EARNINGS_CALL_CHUNKS` | Part 1 |
 | `RAW_COMPANY_NEWS` | Part 1 |
 | `GOLD_COMPANY_NEWS_ANALYZED` | Part 1 |
+| `AGENT_EVAL_DATASET` | Part 3（Cortex Agent Evaluations 用） |
 
 ### AI オブジェクト
 
